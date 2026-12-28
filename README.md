@@ -6,7 +6,7 @@ An independent financial analysis project examining NIKE's historical financial 
 
 This project was developed to strengthen my practical Excel proficiency and understanding of financial accounting, corporate finance, and equity valuation.
 
-**[Download the Excel Workbook](./Nike_Financial_Analysis.xlsx?raw=true)**
+**[Download the Excel Workbook](https://raw.githubusercontent.com/markli02962509-design/nike-financial-analysis/main/Nike_Financial_Analysis.xlsx)**
 
 ## Dashboard Overview
 
