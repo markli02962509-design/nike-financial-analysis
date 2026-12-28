@@ -126,6 +126,7 @@ A supplementary reverse valuation analysis calculates the EBITDA growth or valua
 | Sources | Data sources, analytical methodology and model limitations |
 
 ## How to Use
+> **Excel Compatibility:** For full functionality, open the workbook in Microsoft Excel for Microsoft 365 on desktop. Excel may open downloaded files in Protected View. If you trust the file and its source, select **Enable Editing** to use the interactive dropdowns, adjustable assumptions, and sensitivity analysis features.
 
 1. Download the Excel workbook and open it in Microsoft Excel for Microsoft 365.
 2. Navigate to the Dashboard worksheet and select a fiscal year.
